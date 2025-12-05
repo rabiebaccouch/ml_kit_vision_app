@@ -1,0 +1,15 @@
+# Sound Effects
+This folder should contain the following audio files:
+- success.mp3 (success notification sound)
+- error.mp3 (error notification sound)
+- camera_click.mp3 (camera shutter sound)
+
+To add sounds:
+1. Download or create MP3 files
+2. Place them in this directory
+3. Reference them in the code as 'assets/sounds/filename.mp3'
+
+Example sound sources:
+- Freesound.org
+- Zapsplat.com
+- Pixabay.com/sounds
